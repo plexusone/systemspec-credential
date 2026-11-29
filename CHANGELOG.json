@@ -10,6 +10,15 @@
   ],
   "releases": [
     {
+      "version": "v0.6.0",
+      "date": "2026-11-29",
+      "added": [
+        {
+          "description": "`IssuerSlack` (`slack`), a well-known issuer type for Slack, which issues incoming webhooks that post to a channel; `Issuers` lists it and the registry schema gives it as an example"
+        }
+      ]
+    },
+    {
       "version": "v0.5.0",
       "date": "2026-11-28",
       "added": [
