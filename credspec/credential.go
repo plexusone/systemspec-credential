@@ -180,11 +180,14 @@ const (
 	IssuerRegistrar   = "registrar"
 	// IssuerResend is Resend, which sends an application's email.
 	IssuerResend = "resend"
+	// IssuerSlack is Slack, which issues incoming webhooks that post to a
+	// channel.
+	IssuerSlack = "slack"
 )
 
 // Issuers lists the well-known issuer types.
 func Issuers() []string {
-	return []string{IssuerSelf, IssuerAWS, IssuerCloudflare, IssuerGitHub, IssuerGoogleCloud, IssuerPostgres, IssuerStripe, IssuerRegistrar, IssuerResend}
+	return []string{IssuerSelf, IssuerAWS, IssuerCloudflare, IssuerGitHub, IssuerGoogleCloud, IssuerPostgres, IssuerStripe, IssuerRegistrar, IssuerResend, IssuerSlack}
 }
 
 // Generation says how and where a value is made.

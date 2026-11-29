@@ -354,7 +354,8 @@
             "postgres",
             "stripe",
             "registrar",
-            "resend"
+            "resend",
+            "slack"
           ]
         },
         "account": {
